@@ -1,6 +1,6 @@
 {
  "minsk": {
-  "updated": "2026-11-29 00:48",
+  "updated": "2026-11-29 01:46",
   "source": "select.by",
   "banks": 15,
   "rates": {
@@ -307,7 +307,9 @@
    }
   }
  },
- "errors": [],
+ "errors": [
+  "Telegram: TimeoutError: Page.wait_for_selector: Timeout 45000ms exceeded.\nCall log:\n  - waiting for locator(\".bubble[data-mid]\") to be visible\n"
+ ],
  "moscow_tg": {
   "updated": "2026-11-29 00:49",
   "source": "t.me/obmenvmsk",
