@@ -1,6 +1,6 @@
 {
  "minsk": {
-  "updated": "2026-12-20 01:57",
+  "updated": "2026-12-20 04:50",
   "source": "select.by",
   "banks": 15,
   "rates": {
@@ -314,7 +314,7 @@
  },
  "errors": [],
  "moscow_tg": {
-  "updated": "2026-12-20 01:58",
+  "updated": "2026-12-20 04:51",
   "source": "t.me/obmenvmsk",
   "scanned": 120,
   "offers": 112,
