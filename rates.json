@@ -1,6 +1,6 @@
 {
  "minsk": {
-  "updated": "2026-12-20 04:50",
+  "updated": "2026-12-20 10:56",
   "source": "select.by",
   "banks": 15,
   "rates": {
@@ -9,7 +9,7 @@
     "quote": "BYN",
     "buy": {
      "rate": 3.03,
-     "count": 13,
+     "count": 15,
      "banks": [
       "БНБ-Банк",
       "Статусбанк"
@@ -25,10 +25,10 @@
       },
       {
        "bank": "БНБ-Банк",
-       "branch": "УРМ Для бизнеса",
-       "addr": "пр. Независимости, 173",
-       "lat": 53.9416,
-       "lon": 27.6674,
+       "branch": "ПОВ №8 РМ №8/2",
+       "addr": "ул. Налибокская, 36",
+       "lat": 53.9279,
+       "lon": 27.4328,
        "phone": "+375(17)309-73-09"
       },
       {
@@ -161,7 +161,7 @@
     },
     "sell": {
      "rate": 3.645,
-     "count": 7,
+     "count": 9,
      "banks": [
       "БНБ-Банк",
       "БСБ Банк",
@@ -178,10 +178,10 @@
       },
       {
        "bank": "БНБ-Банк",
-       "branch": "УРМ Для бизнеса",
-       "addr": "пр. Независимости, 173",
-       "lat": 53.9416,
-       "lon": 27.6674,
+       "branch": "ПОВ №8 РМ №8/2",
+       "addr": "ул. Налибокская, 36",
+       "lat": 53.9279,
+       "lon": 27.4328,
        "phone": "+375(17)309-73-09"
       },
       {
@@ -312,7 +312,9 @@
    }
   }
  },
- "errors": [],
+ "errors": [
+  "Telegram: TimeoutError: Page.wait_for_selector: Timeout 45000ms exceeded.\nCall log:\n  - waiting for locator(\".bubble[data-mid]\") to be visible\n"
+ ],
  "moscow_tg": {
   "updated": "2026-12-20 04:51",
   "source": "t.me/obmenvmsk",
